@@ -1,0 +1,324 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #F0F8FF;
+  color: #173b52;
+  line-height: 1.7;
+}
+
+:root {
+  --blue: #075985;
+  --cyan: #0891b2;
+  --light: #e0f2fe;
+  --white: #fff;
+}
+
+header {
+  background: #064e73;
+  color: white;
+  padding: 15px 6%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+nav a:hover {
+  color: #67e8f9;
+}
+
+.hero {
+  min-height: 440px;
+  padding: 80px 8%;
+  background: linear-gradient(135deg,#075985,#0891b2,#38bdf8);
+  color: white;
+  display: flex;
+  align-items: center;
+  text-align: center;
+  justify-content: center;
+}
+
+.hero-content {
+  max-width: 780px;
+}
+
+.hero h1 {
+  font-size: clamp(32px,6vw,53px);
+  line-height: 1.2;
+  margin-bottom: 20px;
+}
+
+.hero p {
+  font-size: 17px;
+  margin-bottom: 25px;
+}
+
+.btn {
+  display: inline-block;
+  background: white;
+  color: #075985;
+  padding: 12px 25px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: bold;
+  margin: 5px;
+  border: none;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background: #cffafe;
+}
+
+.btn-blue {
+  background: #075985;
+  color: white;
+}
+
+section {
+  padding: 65px 7%;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 29px;
+  color: #075985;
+  margin-bottom: 12px;
+}
+
+.subtitle {
+  text-align: center;
+  max-width: 720px;
+  margin: 0 auto 35px;
+  color: #557080;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+  gap: 20px;
+}
+
+.card {
+  background: white;
+  padding: 23px;
+  border-radius: 15px;
+  box-shadow: 0 5px 18px #07598512;
+  transition: .2s;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+}
+
+.card h3 {
+  color: #075985;
+  margin: 8px 0;
+}
+
+.icon {
+  font-size: 36px;
+}
+
+.blue-section {
+  background: #e0f2fe;
+  max-width: none;
+}
+
+.inner {
+  max-width: 1050px;
+  margin: auto;
+}
+
+.highlight {
+  background: #fff7ed;
+  border-left: 5px solid #f59e0b;
+  padding: 18px;
+  border-radius: 8px;
+  margin-top: 20px;
+}
+
+.photo-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+  gap: 18px;
+}
+
+.photo-card {
+  background: white;
+  border-radius: 13px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px #00000010;
+}
+
+.photo-card img {
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+  display: block;
+}
+
+.photo-card p {
+  padding: 15px;
+  font-weight: bold;
+}
+
+.checklist {
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+  max-width: 750px;
+  margin: auto;
+}
+
+.check-item {
+  padding: 12px 0;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.check-item input {
+  margin-right: 10px;
+  transform: scale(1.2);
+  accent-color: #0284c7;
+}
+
+.progress {
+  height: 12px;
+  background: #dbeafe;
+  border-radius: 20px;
+  overflow: hidden;
+  margin: 15px 0;
+}
+
+.progress-bar {
+  height: 100%;
+  width: 0;
+  background: #0891b2;
+  transition: .3s;
+}
+
+.quiz {
+  background: white;
+  padding: 25px;
+  max-width: 750px;
+  margin: auto;
+  border-radius: 15px;
+  box-shadow: 0 5px 18px #07598512;
+}
+
+.question {
+  margin: 20px 0;
+  padding: 18px;
+  background: #f0f9ff;
+  border-radius: 10px;
+}
+
+.question label {
+  display: block;
+  margin: 8px 0;
+  cursor: pointer;
+}
+
+.question input {
+  margin-right: 8px;
+}
+
+#quizResult {
+  margin-top: 20px;
+  padding: 15px;
+  border-radius: 10px;
+  display: none;
+  background: #e0f2fe;
+}
+
+.poster {
+  text-align: center;
+  background: linear-gradient(145deg,#075985,#0891b2);
+  color: white;
+  padding: 30px;
+  border-radius: 15px;
+}
+
+.poster h3 {
+  font-size: 25px;
+}
+
+.resource a {
+  color: #0369a1;
+  font-weight: bold;
+  overflow-wrap: anywhere;
+}
+
+.resource p {
+  margin: 12px 0;
+}
+
+footer {
+  background: #064e73;
+  color: white;
+  text-align: center;
+  padding: 35px 15px;
+}
+
+footer a {
+  color: #bae6fd;
+}
+
+.small {
+  font-size: 13px;
+  opacity: .85;
+}
+
+@media(max-width:650px) {
+  header {
+    justify-content: center;
+  }
+
+  nav {
+    justify-content: center;
+    gap: 10px;
+  }
+
+  nav a {
+    font-size: 12px;
+  }
+
+  .hero {
+    padding: 65px 20px;
+  }
+
+  section {
+    padding: 45px 6%;
+  }
+}
